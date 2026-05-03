@@ -1,0 +1,77 @@
+name: prayer
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Architecture & State Management
+  flutter_bloc: ^9.1.1
+  get_it: ^9.2.1
+  dartz: ^0.10.1
+
+  # Data & Networking
+  dio: ^5.9.2
+
+
+  # Islamic & Location Services
+  adhan: ^2.0.0+1
+  geolocator: ^14.0.2
+  hijri: ^3.0.0  
+
+  # Notifications & Time
+  flutter_local_notifications: ^20.1.0
+  timezone: ^0.10.1
+
+  # UI & Utilities
+  flutter_svg: ^2.2.4
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.5
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  isar_generator: ^3.1.0
+  build_runner: ^2.4.7
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/new_app_icon.webp"
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/hadiths/
+    - assets/sounds/
+    - assets/images/
+    - assets/icons/
+
+  # An image asset can refer to one or more resolution-specific "variants"
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies
+  # https://flutter.dev/to/asset-from-package
+
+  # Fonts example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic

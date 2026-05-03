@@ -1,0 +1,14 @@
+{
+  "appName": "Muslim App",
+  "prayerTimes": "Prayer Times",
+  "quran": "Quran",
+  "azkar": "Azkar",
+  "settings": "Settings",
+  "fajr": "Fajr",
+  "dhuhr": "Dhuhr",
+  "asr": "Asr",
+  "maghrib": "Maghrib",
+  "isha": "Isha",
+  "nextPrayer": "Next Prayer",
+  "timeRemaining": "Remaining Time"
+}
