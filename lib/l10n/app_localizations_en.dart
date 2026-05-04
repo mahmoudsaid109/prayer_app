@@ -42,5 +42,31 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nextPrayer => 'Next Prayer';
 
   @override
-  String get timeRemaining => 'Remaining Time';
+  String prayerNotificationTitle(String prayerName) {
+    return 'It\'s time for $prayerName prayer';
+  }
+
+  @override
+  String get prayerNotificationBody => 'Come to prayer, come to success';
+
+  @override
+  String get kahfTitle => 'Surah Al-Kahf 📖';
+
+  @override
+  String get kahfBody =>
+      'A light between the two Fridays. Don\'t forget to read Surah Al-Kahf.';
+
+  @override
+  String get fastingMondayTitle => 'Monday Fasting 🌙';
+
+  @override
+  String get fastingMondayBody =>
+      'Deeds are presented on Monday and Thursday, and I love that my deeds are presented while I am fasting.';
+
+  @override
+  String get fastingThursdayTitle => 'Thursday Fasting 🌙';
+
+  @override
+  String get fastingThursdayBody =>
+      'Tomorrow is Thursday, don\'t forget the intention to fast to earn the reward.';
 }

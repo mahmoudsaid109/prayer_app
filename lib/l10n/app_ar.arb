@@ -10,5 +10,18 @@
   "maghrib": "المغرب",
   "isha": "العشاء",
   "nextPrayer": "الصلاة القادمة",
-  "timeRemaining": "الوقت المتبقي"
+  "prayerNotificationTitle": "حان الآن موعد صلاة {prayerName}",
+  "@prayerNotificationTitle": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+  "prayerNotificationBody": "حي على الصلاة، حي على الفلاح",
+
+  "kahfTitle": "سورة الكهف 📖",
+  "kahfBody": "نور ما بين الجمعتين.. لا تنس قراءة سورة الكهف.",
+  "fastingMondayTitle": "صيام الإثنين 🌙",
+  "fastingMondayBody": "تُعرض الأعمال يوم الإثنين والخميس، فأحب أن يُعرض عملي وأنا صائم.",
+  "fastingThursdayTitle": "صيام الخميس 🌙",
+  "fastingThursdayBody": "غداً الخميس، لا تنسَ نية الصيام لتنال الأجر."
 }

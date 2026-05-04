@@ -10,5 +10,18 @@
   "maghrib": "Maghrib",
   "isha": "Isha",
   "nextPrayer": "Next Prayer",
-  "timeRemaining": "Remaining Time"
+  "prayerNotificationTitle": "It's time for {prayerName} prayer",
+  "@prayerNotificationTitle": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+  "prayerNotificationBody": "Come to prayer, come to success",
+  
+  "kahfTitle": "Surah Al-Kahf 📖",
+  "kahfBody": "A light between the two Fridays. Don't forget to read Surah Al-Kahf.",
+  "fastingMondayTitle": "Monday Fasting 🌙",
+  "fastingMondayBody": "Deeds are presented on Monday and Thursday, and I love that my deeds are presented while I am fasting.",
+  "fastingThursdayTitle": "Thursday Fasting 🌙",
+  "fastingThursdayBody": "Tomorrow is Thursday, don't forget the intention to fast to earn the reward."
 }

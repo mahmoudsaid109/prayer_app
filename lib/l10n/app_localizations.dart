@@ -164,11 +164,53 @@ abstract class AppLocalizations {
   /// **'Next Prayer'**
   String get nextPrayer;
 
-  /// No description provided for @timeRemaining.
+  /// No description provided for @prayerNotificationTitle.
   ///
   /// In en, this message translates to:
-  /// **'Remaining Time'**
-  String get timeRemaining;
+  /// **'It\'s time for {prayerName} prayer'**
+  String prayerNotificationTitle(String prayerName);
+
+  /// No description provided for @prayerNotificationBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Come to prayer, come to success'**
+  String get prayerNotificationBody;
+
+  /// No description provided for @kahfTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Surah Al-Kahf 📖'**
+  String get kahfTitle;
+
+  /// No description provided for @kahfBody.
+  ///
+  /// In en, this message translates to:
+  /// **'A light between the two Fridays. Don\'t forget to read Surah Al-Kahf.'**
+  String get kahfBody;
+
+  /// No description provided for @fastingMondayTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Monday Fasting 🌙'**
+  String get fastingMondayTitle;
+
+  /// No description provided for @fastingMondayBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Deeds are presented on Monday and Thursday, and I love that my deeds are presented while I am fasting.'**
+  String get fastingMondayBody;
+
+  /// No description provided for @fastingThursdayTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Thursday Fasting 🌙'**
+  String get fastingThursdayTitle;
+
+  /// No description provided for @fastingThursdayBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tomorrow is Thursday, don\'t forget the intention to fast to earn the reward.'**
+  String get fastingThursdayBody;
 }
 
 class _AppLocalizationsDelegate

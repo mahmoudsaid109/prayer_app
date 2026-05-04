@@ -42,5 +42,30 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nextPrayer => 'الصلاة القادمة';
 
   @override
-  String get timeRemaining => 'الوقت المتبقي';
+  String prayerNotificationTitle(String prayerName) {
+    return 'حان الآن موعد صلاة $prayerName';
+  }
+
+  @override
+  String get prayerNotificationBody => 'حي على الصلاة، حي على الفلاح';
+
+  @override
+  String get kahfTitle => 'سورة الكهف 📖';
+
+  @override
+  String get kahfBody => 'نور ما بين الجمعتين.. لا تنس قراءة سورة الكهف.';
+
+  @override
+  String get fastingMondayTitle => 'صيام الإثنين 🌙';
+
+  @override
+  String get fastingMondayBody =>
+      'تُعرض الأعمال يوم الإثنين والخميس، فأحب أن يُعرض عملي وأنا صائم.';
+
+  @override
+  String get fastingThursdayTitle => 'صيام الخميس 🌙';
+
+  @override
+  String get fastingThursdayBody =>
+      'غداً الخميس، لا تنسَ نية الصيام لتنال الأجر.';
 }
